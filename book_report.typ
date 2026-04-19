@@ -82,7 +82,7 @@ In Kapitel 1 aus dem Roman "Die Tribute von Panem" von der Autorin Suzanne Colli
 
 Das erste Kapitel wird aus der Ich-Perspektive von Katniss Everdeen erzählt, die im verarmten Distrikt 12 lebt. Sie kümmert sich, seit ihr Vater gestorben ist, um ihre Mutter und ihre kleine Schwester Prim. Um ihre Familie zu ernähren, geht Katniss heimlich jagen, häufig in Begleitung ihres Freundes Gale.
 
-Es ist der Tag der Ernte, bei der aus jedem Distrikt ein Junge und ein Mädchen ausgelost werden, die an den Hungerspielen teilnehmen müssen. Diese Spiele dienen dem Kapitol zur Machtdemonstration und als Strafe für einen frühreren Aufstand.
+Es ist der Tag der Ernte, bei der aus jedem Distrikt ein Junge und ein Mädchen ausgelost werden, die an den Hungerspielen teilnehmen müssen. Diese Spiele dienen dem Kapitol zur Machtdemonstration und als Strafe für einen früheren Aufstand.
 
 Katniss macht sich große Sorgen um Prim, da diese zum ersten Mal in der Lostrommel ist. Trotz geringer Chancen wird ausgerechnet Prim als weibliches Tribut ausgelost. In einem emotionalen Moment meldet sich Katniss freiwillig an ihrer Stelle.
 
@@ -97,7 +97,8 @@ Das Hauptereignis dieses Kapitels ist die Auslosung der Tribute und die spontane
 
 In Kapitel 10 aus dem Roman „Die Tribute von Panem" von der Autorin Suzanne Collins beginnt der zweite Teil mit dem Titel „Die Spiele". Dieses Kapitel handelt vor allem von dem letzten Tag, bevor die Tribute in die Arena gebracht werden, sowie den wenigen Momenten bevor die Spiele beginnen.
 
-Der Beginn des Kapitels beschäftigt sich noch mit den Interviews, das Liebesgeständnis von Peeta macht Katniss sehr wütend, weshalb es nach den Interviews zu einem Streit kommt, der von dem Rest des Teams aufgeklärt wird. Katniss wurde damit ein Strategischer Vorteil verschaffen, der sie begehrenswert macht und ihr eigenes schwaches Interview in den Hintergrund rücken lässt
+Der Beginn des Kapitels beschäftigt sich noch mit den Interviews, das Liebesgeständnis von Peeta macht Katniss sehr wütend, weshalb es nach den Interviews zu einem Streit kommt, der von dem Rest des Teams aufgeklärt wird. Katniss wurde damit ein Strategischer Vorteil verschaffen, der sie begehrenswert macht und ihr eigenes schwaches Interview in den Hintergrund rücken lässt.
+
 Am nächsten Morgen werden die Tribute abgeholt, mit Aufspürern versehen und zur Arena gebracht.
 Cinna begleitet Katniss bis zu den letzten Sekunden und gibt ihr noch die Spotttölpel Brosche als Überraschung mit, eine Stimme verkündet dass die Spiele in kurzer Zeit starten, Katniss wird über einen Zylinder-Aufzug in die Arena gebracht, der Moderator verkündet den Beginn der vierundsiebzigsten Hungerspiele.
 
@@ -128,7 +129,7 @@ Die Rettung Peetas wird von der Bevölkerung als Auflehnung gegen das System ver
 = Figurenanalyse: Katniss
 == Einleitung
 
-Katniss Everdeen ist die Ich-Erzählerin und Protagonistin von Suzanne Collins dystopischem Roman "Die Tribute von Panem - Tödliche Spiele"(2008). Als 16-jähriges Mädchen aus dem verarmten Distrikt 12 entwickelt sie sich im Laufe der Handlung von einer schweigenden Überlebenskämpferin zu einer Symbolfigur des Widerstands.
+Katniss Everdeen ist die Ich-Erzählerin und Protagonistin von Suzanne Collins dystopischem Roman "Die Tribute von Panem - Tödliche Spiele". Als 16-jähriges Mädchen aus dem verarmten Distrikt 12 entwickelt sie sich im Laufe der Handlung von einer schweigenden Überlebenskämpferin zu einer Symbolfigur des Widerstands.
 Die folgende Analyse untersucht ihre zentralen Charaktermerkmale anhand ausgewählter Textbelege.
 
 == Äußere Erscheinung und soziale Herkunft
@@ -140,8 +141,8 @@ Katniss beschreibt sich selbst mit ihren Zügen der sogenannten Saum-Bevölkerun
 )[Ich ziehe die Hose an, ein Hemd,
 stopfe meinen langen dunklen Zopf unter eine Mütze und
 greife nach meiner Provianttasche]
-== Schutzinstikt und Opferbereitschaft
-Das hervorstechenste Merkmal von Katniss' Charakter ist ihr ausgeprägter Schutzinstinkt, der sich vor allem in ihrer Beziehung zu Prim, ihrer jüngeren Schwester zeigt. Die spontane Entscheidung, sich bei der Auslosung freiwillig an Prims Stelle zu melden, ist die dramatischste Ausdrucksform dieser Eigenschaft und gleichzeitig die Handlung, die die gesamte Geschichte in Gang setzt. Katniss opfert sich nicht aus Patriotismus oder Heldenmut, sondern aus purer, instinktiver Geschwisterliebe.
+== Schutzinstinkt und Opferbereitschaft
+Das hervorstechendste Merkmal von Katniss' Charakter ist ihr ausgeprägter Schutzinstinkt, der sich vor allem in ihrer Beziehung zu Prim, ihrer jüngeren Schwester zeigt. Die spontane Entscheidung, sich bei der Auslosung freiwillig an Prims Stelle zu melden, ist die dramatischste Ausdrucksform dieser Eigenschaft und gleichzeitig die Handlung, die die gesamte Geschichte in Gang setzt. Katniss opfert sich nicht aus Patriotismus oder Heldenmut, sondern aus purer, instinktiver Geschwisterliebe.
 
 *Textbeleg*
 #quote(
@@ -150,7 +151,7 @@ Das hervorstechenste Merkmal von Katniss' Charakter ist ihr ausgeprägter Schutz
 Die Unmittelbarkeit und Emotionalität dieses Momentes, das Schreien, das Drängen durch die Menge, unterstreicht dass Katniss Reaktion kein kalkulierter Entschluss, sondern ein Reflex bedingungsloser Liebe ist.
 
 == Überlebenswille und Pragmatismus
-Katniss ist zu tiefst pragmatisch. Seit dem Tod ihres Vaters hat sie als Haupternährerin der Familie gelernt, illegal im Wald zu jagen, Fallen zu stellen und Güter auf dem Schwarzmarkt zu handeln. Emotionen betrachtet sie als Luxus, den sie sich kaum leisten kann. Dieser nüchterne Überlebensfokus prägt ihr Denken auch in den Spielen: Sie analysiert Situationen kühl und trifft Entscheidungen auf Basis von Nützlichkeit. Gleichzeitig zeigt diese Eigenschaft ihre Zerrissenheit, sie unterdrückt Gefühle nicht, weil sie keine hätte, sondern weil sie überleben muss.
+Katniss ist zutiefst pragmatisch. Seit dem Tod ihres Vaters hat sie als Haupternährerin der Familie gelernt, illegal im Wald zu jagen, Fallen zu stellen und Güter auf dem Schwarzmarkt zu handeln. Emotionen betrachtet sie als Luxus, den sie sich kaum leisten kann. Dieser nüchterne Überlebensfokus prägt ihr Denken auch in den Spielen: Sie analysiert Situationen kühl und trifft Entscheidungen auf Basis von Nützlichkeit. Gleichzeitig zeigt diese Eigenschaft ihre Zerrissenheit, sie unterdrückt Gefühle nicht, weil sie keine hätte, sondern weil sie überleben muss.
 
 *Textbeleg*
 #quote(
@@ -167,7 +168,7 @@ Trotz ihrer harten Fassade ist Katniss eine zutiefst gefühlvolle Figur. Besonde
 Katniss verweigert die Entmenschlichung die das Kapitol durch die Spiele betreibt, und stellt Rues Würde wieder her, eine kleine, aber politisch bedeutsame Geste.
 
 == Unbewusste Rebellion und Symbolcharakter
-Katniss wird zum Symbol des Widerstands, ohne es zunächst bewusst anzustreben. Ihre Handlungen, die Blumen für Rue, die Drohung mit den Nachtschattenbeeren, sind primär von Emotionen geleitet, werden aber von der unterdrückten Bevölkerung als politische Botschaft gelesen. Diese Spannung zwischen dem Persönlichen und Politischen ihrer Handlung macht Katniss zu einer vielschichten, glaubwürdigen Heldin, die keine einfachen Antworten liefert.
+Katniss wird zum Symbol des Widerstands, ohne es zunächst bewusst anzustreben. Ihre Handlungen, die Blumen für Rue, die Drohung mit den Nachtschattenbeeren, sind primär von Emotionen geleitet, werden aber von der unterdrückten Bevölkerung als politische Botschaft gelesen. Diese Spannung zwischen dem Persönlichen und Politischen ihrer Handlung macht Katniss zu einer vielschichtigen, glaubwürdigen Heldin, die keine einfachen Antworten liefert.
 
 *Textbeleg*
 #quote(
@@ -197,7 +198,7 @@ Haymitch wird als älterer Mann mit dickem Bauch beschrieben, der oft betrunken 
 == Alkoholismus und Trauma
 Haymitchs Alkoholismus ist eine direkte Folge seiner traumatischen Erfahrungen in den Spielen.
 Er nutzt Alkohol als Bewältigungsmittel, um mit den Erinnerungen und Schuldgefühlen umgehen zu können. Sein Verhalten ist oft unberechenbar und er wirkt desinteressiert.
-Dennoch zeigt er immer wieder, dass er sich um Katniss und Peeta kümmert, auch wenn er dies auf seine eigene, oft unkonventielle Weiste tut.
+Dennoch zeigt er immer wieder, dass er sich um Katniss und Peeta kümmert, auch wenn er dies auf seine eigene, oft unkonventionelle Weise tut.
 #pagebreak()
 *Textbeleg*
 #quote(
@@ -503,12 +504,6 @@ Ebenfalls dienen die Arenen nach den Spielen als historische Orte, die von den B
 
 #quote(
   attribution: [Katniss Everdeen],
-)[rgendwie ist es nicht richtig, uns
-  als Team zu präsentieren und uns dann in eine Arena zu
-  sperren, damit wir uns gegenseitig umbringen.]
-
-#quote(
-  attribution: [Katniss Everdeen],
 )[Irgendwie ist es nicht richtig, uns als Team zu präsentieren und uns dann in eine Arena zu
   sperren, damit wir uns gegenseitig umbringen.]
 
@@ -612,7 +607,7 @@ Die Autorin nutzt Katniss' Perspektive, um die Themen von Überleben, Moral und 
 Dabei verwendet sie auch eine Vielzahl von rhetorischen Mitteln, wie zum Beispiel Metaphern, um die Emotionen und Gedanken von Katniss zu verdeutlichen. Zum Beispiel beschreibt Katniss ihre Gefühle oft in Bezug auf die Natur oder Tiere, was ihre Verbindung zur natürlichen Welt und ihre Instinkte als Überlebenskünstlerin unterstreicht.
 
 Oft sind ihre Gedanken von einer gewissen Dunkelheit und Verzweiflung geprägt, was die Brutalität der Welt, in der sie lebt, widerspiegelt. Gleichzeitig zeigt ihre Sprache auch ihre Stärke und ihren Mut, da sie sich nicht nur auf das Überleben konzentriert, sondern auch auf die moralischen Fragen und die Möglichkeit des Widerstands gegen das Kapitol.
-Sie kritisiert das System, oft auch unterschwelig, und zeigt ihre Ablehnung gegenüber der Gewalt und Unterdrückung des Kapitols, was ihre Haltung als rebellische Figur weiter betont.
+Sie kritisiert das System, oft auch unterschwellig, und zeigt ihre Ablehnung gegenüber der Gewalt und Unterdrückung des Kapitols, was ihre Haltung als rebellische Figur weiter betont.
 
 #quote(
   attribution: [Katniss Everdeen],
